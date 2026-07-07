@@ -4,12 +4,11 @@ Ovaj repozitorij sadrži izvorni kod za **Pametni automat za prodaju** razvijen 
 
 ## Članovi tima
 * **Mirza Hodžić, Emina Vatrić, Ajša Brka, Irhad Breščić**
-* *(Dodajte ostale članove tima ukoliko ih ima)*
 
 ## Dokumentacija i Linkovi
 
 * **[Korisničko uputstvo (PDF)](https://files.hodzicmirza.com/Pametni_automat_za_prodaju_korisnicko_uputstvo.pdf)**  
-  Detaljno uputstvo o korištenju i rukovanju automatom iz perspektive krajnjeg korisnika i administratora.
+  Detaljno uputstvo o korištenju automata iz perspektive krajnjeg korisnika i administratora.
   
 * **[Dokumentacija realizacije (PDF)](https://files.hodzicmirza.com/Pametni_automat_za_prodaju_dokumentacija_realizacije.pdf)**  
   Tehnička dokumentacija, šeme povezivanja hardvera i arhitektura sistema.
