@@ -29,5 +29,5 @@ Ovaj repozitorij sadrži izvorni kod za **Pametni automat za prodaju** razvijen 
 ## Pokretanje
 
 1. Konfigurišite svoje MQTT i Wi-Fi postavke u `konfiguracija.py`.
-2. Prebacite sve `.py` datoteke i direktorij `/web` na internu memoriju ESP32 uređaja (ili SD karticu).
+2. Prebacite sve `.py` datoteke i direktorij `/web` na internu memoriju ESP32 uređaja.
 3. Resetujte mikrokontroler; uređaj će se inicijalizovati i započeti rad u `main.py`.
